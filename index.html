@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="School website with admissions, academics, announcements and an admin dashboard.">
+  <title>Bright Future Public School</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- SheetJS is used to export admission and interview responses as Excel files. -->
+  <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
+</head>
+<body>
+  <div class="topbar"><div class="container topbar-inner"><span>📍 Your City, State</span><span>✉ info@brightfuture.edu.in &nbsp; | &nbsp; ☎ +91 98765 43210</span></div></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home"><span class="brand-mark">BF</span><span><b>BRIGHT FUTURE</b><small>PUBLIC SCHOOL</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+      <nav id="mainNav">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#admission">Admissions</a><a href="#contact">Contact</a>
+        <button class="nav-admin" id="openAdmin">Admin Login</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <span class="eyebrow">LEARN • GROW • SUCCEED</span>
+        <h1>Building bright minds<br><em>for a better tomorrow.</em></h1>
+        <p>A caring learning community where every student is encouraged to discover their strengths, build confidence and achieve their dreams.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#admission">Apply for Admission <span>→</span></a><a class="btn btn-outline" href="#about">Discover Our School</a></div>
+        <div class="hero-note"><span class="note-dot"></span> Admissions are open for the new academic session</div>
+      </div>
+      <div class="hero-stat"><strong>20+</strong><span>Years of<br>Excellence</span></div>
+    </section>
+
+    <section class="quick-strip"><div class="container quick-grid">
+      <div><span class="quick-icon">🎓</span><span><b>Quality Education</b><small>Learning for life</small></span></div>
+      <div><span class="quick-icon">👩‍🏫</span><span><b>Expert Faculty</b><small>Dedicated educators</small></span></div>
+      <div><span class="quick-icon">🌱</span><span><b>Holistic Growth</b><small>Beyond classrooms</small></span></div>
+      <div><span class="quick-icon">🏆</span><span><b>Strong Values</b><small>Character and care</small></span></div>
+    </div></section>
+
+    <section class="section" id="about"><div class="container two-col">
+      <div class="photo-card"><div class="photo-overlay"><span>OUR PROMISE</span><b>Every child has<br>a bright future.</b></div></div>
+      <div class="section-copy"><span class="eyebrow">WELCOME TO OUR SCHOOL</span><h2>Education that inspires <em>excellence.</em></h2>
+        <p>At Bright Future Public School, we believe education is more than textbooks and examinations. We create a supportive environment that nurtures curiosity, creativity, discipline and lifelong learning.</p>
+        <p>Our aim is to help students become confident, responsible and compassionate individuals, ready to contribute positively to society.</p>
+        <div class="check-list"><span>✓ Student-centred learning</span><span>✓ Safe and supportive campus</span><span>✓ Academics, sports and co-curricular activities</span></div>
+        <a class="text-link" href="#contact">Know more about us →</a>
+      </div>
+    </div></section>
+
+    <section class="section soft" id="academics"><div class="container">
+      <div class="section-heading"><span class="eyebrow">ACADEMIC PROGRAMMES</span><h2>A strong foundation for <em>every stage.</em></h2><p>Age-appropriate learning that builds knowledge, skills and confidence.</p></div>
+      <div class="card-grid three">
+        <article class="info-card"><div class="card-icon">🧸</div><h3>Pre-Primary</h3><p>Play-based activities that build communication, creativity and early learning skills.</p><span class="card-arrow">01</span></article>
+        <article class="info-card"><div class="card-icon">📚</div><h3>Primary School</h3><p>Strong fundamentals in languages, mathematics, science and environmental studies.</p><span class="card-arrow">02</span></article>
+        <article class="info-card"><div class="card-icon">🔬</div><h3>Middle & Senior School</h3><p>Deeper subject knowledge, practical learning and preparation for future pathways.</p><span class="card-arrow">03</span></article>
+      </div>
+    </div></section>
+
+    <section class="section" id="facilities"><div class="container">
+      <div class="section-heading"><span class="eyebrow">CAMPUS & FACILITIES</span><h2>Room to learn, play <em>and explore.</em></h2></div>
+      <div class="facility-grid">
+        <div class="facility f1"><span>01</span><b>Smart Classrooms</b></div><div class="facility f2"><span>02</span><b>Science & Computer Labs</b></div><div class="facility f3"><span>03</span><b>Sports & Activities</b></div><div class="facility f4"><span>04</span><b>Library & Reading Zone</b></div>
+      </div>
+    </div></section>
+
+    <section class="admission-banner"><div class="container banner-inner"><div><span class="eyebrow">TAKE THE FIRST STEP</span><h2>Your child's journey<br>to success starts here.</h2><p>Submit an enquiry and our admission team will contact you.</p></div><a class="btn btn-light" href="#admission">Start Admission Enquiry →</a></div></section>
+
+    <section class="section soft" id="admission"><div class="container form-layout">
+      <div class="section-copy"><span class="eyebrow">ADMISSIONS 2026–27</span><h2>Begin your <em>application.</em></h2><p>Fill in the details below. Our admission team will review your enquiry and get in touch with you.</p><div class="admission-points"><div>01 <span><b>Submit enquiry</b><small>Share student and parent details.</small></span></div><div>02 <span><b>Interaction / interview</b><small>Our team will guide you through the next step.</small></span></div><div>03 <span><b>Admission confirmation</b><small>Complete the required formalities.</small></span></div></div></div>
+      <form class="form-card" id="admissionForm">
+        <h3>Admission Enquiry Form</h3><p class="form-sub">Fields marked * are required.</p>
+        <div class="field-grid">
+          <label>Student's full name *<input name="studentName" required placeholder="Enter student's name"></label>
+          <label>Date of birth *<input name="dob" type="date" required></label>
+          <label>Applying for class *<select name="classApplying" required><option value="">Select class</option><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option><option>Class 11</option><option>Class 12</option></select></label>
+          <label>Parent / guardian name *<input name="parentName" required placeholder="Enter parent name"></label>
+          <label>Mobile number *<input name="phone" type="tel" pattern="[0-9+\-\s]{10,15}" required placeholder="10-digit mobile number"></label>
+          <label>Email address<input name="email" type="email" placeholder="name@example.com"></label>
+          <label class="full">Address<textarea name="address" rows="3" placeholder="Enter complete address"></textarea></label>
+          <label class="full">Previous school (if any)<input name="previousSchool" placeholder="Name of previous school"></label>
+        </div>
+        <label class="consent"><input type="checkbox" required> I confirm that the information provided is correct.</label>
+        <button class="btn btn-primary full-btn" type="submit">Submit Admission Enquiry →</button><p class="form-message" id="admissionMessage" role="status"></p>
+      </form>
+    </div></section>
+
+    <section class="section" id="interview"><div class="container interview-layout"><div><span class="eyebrow">MEET OUR TEAM</span><h2>Schedule an <em>interaction.</em></h2><p>Parents or shortlisted applicants can request an interview or interaction slot. The school team will confirm the schedule separately.</p></div>
+      <form class="form-card compact" id="interviewForm"><h3>Interview Request</h3><div class="field-grid">
+        <label>Student's name *<input name="studentName" required></label><label>Parent's name *<input name="parentName" required></label>
+        <label>Mobile number *<input name="phone" type="tel" pattern="[0-9+\-\s]{10,15}" required></label><label>Applying for class *<select name="classApplying" required><option value="">Select class</option><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option><option>Class 11</option><option>Class 12</option></select></label>
+        <label>Preferred date<input name="preferredDate" type="date" id="preferredDate"></label><label>Preferred time<select name="preferredTime"><option value="">Select time</option><option>10:00 AM – 11:00 AM</option><option>11:00 AM – 12:00 PM</option><option>12:00 PM – 01:00 PM</option><option>02:00 PM – 03:00 PM</option><option>03:00 PM – 04:00 PM</option></select></label>
+        <label class="full">Message / notes<textarea name="notes" rows="3" placeholder="Anything you would like us to know?"></textarea></label>
+      </div><button class="btn btn-primary full-btn" type="submit">Send Interview Request →</button><p class="form-message" id="interviewMessage" role="status"></p></form>
+    </div></section>
+
+    <section class="section soft" id="contact"><div class="container contact-layout"><div><span class="eyebrow">GET IN TOUCH</span><h2>We would love to <em>hear from you.</em></h2><p>Have a question about admissions, academics or school facilities? Contact our office.</p><div class="contact-item">📍 <span><b>Address</b><small>School Address, Your City, State, PIN</small></span></div><div class="contact-item">☎ <span><b>Phone</b><small>+91 98765 43210</small></span></div><div class="contact-item">✉ <span><b>Email</b><small>info@brightfuture.edu.in</small></span></div></div><div class="contact-box"><h3>Office Hours</h3><p>Monday – Saturday</p><b>09:00 AM – 04:00 PM</b><hr><p>For admission-related queries, please submit the enquiry form or call the school office.</p><a class="text-link" href="#admission">Admission enquiry →</a></div></div></section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">BF</span><span><b>BRIGHT FUTURE</b><small>PUBLIC SCHOOL</small></span></a><p>© <span id="year"></span> Bright Future Public School. All rights reserved.</p><a href="#" id="footerAdmin">Admin access</a></div></footer>
+
+  <!-- Admin login and dashboard -->
+  <div class="modal-backdrop" id="adminModal" aria-hidden="true">
+    <div class="modal login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle"><button class="modal-close" data-close aria-label="Close">×</button>
+      <div id="loginPanel"><span class="eyebrow">RESTRICTED AREA</span><h2 id="loginTitle">Admin <em>Login</em></h2><p class="muted">Sign in to manage admission and interview enquiries.</p>
+        <form id="loginForm"><label>Username<input name="username" autocomplete="username" required placeholder="Admin username"></label><label>Password<input name="password" type="password" autocomplete="current-password" required placeholder="Password"></label><button class="btn btn-primary full-btn">Login to dashboard →</button><p class="form-message" id="loginMessage"></p></form>
+        <p class="demo-hint">Demo login: <b>admin</b> / <b>School@123</b></p>
+      </div>
+      <div id="dashboardPanel" hidden>
+        <div class="dashboard-head"><div><span class="eyebrow">SCHOOL MANAGEMENT</span><h2>Admin <em>Dashboard</em></h2></div><button class="btn btn-outline small-btn" id="logoutBtn">Logout</button></div>
+        <div class="dashboard-stats"><div><small>Admissions</small><b id="admissionCount">0</b></div><div><small>Interview requests</small><b id="interviewCount">0</b></div></div>
+        <div class="tabs"><button class="tab active" data-tab="admissions">Admission responses</button><button class="tab" data-tab="interviews">Interview responses</button></div>
+        <div class="table-tools"><input id="tableSearch" placeholder="Search responses..."><button class="btn btn-primary small-btn" id="exportBtn">↓ Export Excel</button><button class="btn btn-outline small-btn" id="clearBtn">Clear data</button></div>
+        <div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+        <p class="dashboard-note">Responses are stored in this browser only. Export regularly and keep the Excel files secure.</p>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
